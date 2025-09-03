@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fontech Lights</title>
+<style>
+    /* Global Styles */
+    * {
+        box-sizing: border-box;
+        scroll-behavior: smooth;
+    }
+    body {
+        font-family: 'Arial', sans-serif;
+        margin: 0;
+        background-color: #f0f0f0;
+        color: #333;
+    }
+
+    /* Header */
+    header {
+        background: linear-gradient(135deg, #6b8e23, #a2d149);
+        color: #fff;
+        padding: 50px 20px;
+        text-align: center;
+    }
+    header h1 {
+        margin: 0;
+        font-size: 3em;
+    }
+    header p {
+        font-size: 1.3em;
+        margin-top: 10px;
+    }
+
+    /* Navigation */
+    nav {
+        display: flex;
+        justify-content: center;
+        background-color: #444;
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+    }
+    nav a {
+        color: #fff;
+        text-decoration: none;
+        padding: 15px 20px;
+        transition: background 0.3s, color 0.3s;
+    }
+    nav a:hover {
+        background-color: #6b8e23;
+        color: #fff;
+        border-radius: 5px;
+    }
+
+    /* Sections */
+    section {
+        padding: 60px 20px;
+        max-width: 1200px;
+        margin: auto;
+        background-color: #fff;
+        margin-bottom: 30px;
+        border-radius: 15px;
+        box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    }
+    section h2 {
+        text-align: center;
+        margin-bottom: 30px;
+        color: #6b8e23;
+    }
+
+    /* Products Gallery */
+    .products {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 25px;
+        justify-items: center;
+    }
+    .product-card {
+        background-color: #f9f9f9;
+        border-radius: 15px;
+        padding: 20px;
+        text-align: center;
+        transition: transform 0.3s, box-shadow 0.3s;
+        width: 100%;
+    }
+    .product-card:hover {
+        transform: translateY(-10px);
+        box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+    }
+    .product-card img {
+        width: 100%;
+        border-radius: 10px;
+        margin-bottom: 15px;
+    }
+
+    /* Contact */
+    .contact-info p {
+        text-align: center;
+        margin: 5px 0;
+    }
+
+    /* Footer */
+    footer {
+        background-color: #444;
+        color: #fff;
+        text-align: center;
+        padding: 25px 20px;
+        margin-top: 20px;
+    }
+
+    /* Responsive Text */
+    @media (max-width: 600px) {
+        header h1 { font-size: 2.2em; }
+        header p { font-size: 1em; }
+    }
+</style>
+</head>
+<body>
+
+<header>
+    <h1>Fontech Lights</h1>
+    <p>Eco-Art Lighting from Recycled Materials</p>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#products">Products</a>
+    <a href="#why-us">Why Us</a>
+    <a href="#sponsors">Sponsors</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+    <h2>About Us</h2>
+    <p>Fontech Lights creates artistic and functional lighting fixtures using recycled plastic, PVC pipes, and other found materials. Our mission is to transform waste into beauty, while promoting sustainable design and eco-conscious living.</p>
+</section>
+
+<section id="products">
+    <h2>Our Products</h2>
+    <div class="products">
+        <div class="product-card">
+            <img src="https://via.placeholder.com/250x150.png?text=Wall+Light" alt="Wall Light">
+            <h3>Wall Light</h3>
+            <p>Made from recycled plastic bottles. Unique and eco-friendly design.</p>
+        </div>
+        <div class="product-card">
+            <img src="https://via.placeholder.com/250x150.png?text=Chandelier" alt="Chandelier">
+            <h3>Chandelier</h3>
+            <p>Crafted from PVC pipes and LED lights. Stylish, sustainable lighting.</p>
+        </div>
+        <div class="product-card">
+            <img src="https://via.placeholder.com/250x150.png?text=Table+Lamp" alt="Table Lamp">
+            <h3>Table Lamp</h3>
+            <p>Eco-friendly and artistic. Perfect for any living space.</p>
+        </div>
+    </div>
+</section>
+
+<section id="why-us">
+    <h2>Why Us</h2>
+    <p>We combine creativity, sustainability, and functionality. Every piece is handcrafted with care to bring unique, eco-conscious lighting solutions to your space.</p>
+</section>
+
+<section id="sponsors">
+    <h2>Sponsors</h2>
+    <p>We partner with organizations and brands that share our vision of sustainable art and design. Become a sponsor to support innovative eco-art projects.</p>
+</section>
+
+<section id="contact">
+    <h2>Contact</h2>
+    <div class="contact-info">
+        <p>Email: fonsohalbert250@gmail.com</p>
+        <p>Phone: +237677815004 / +237650453925</p>
+    </div>
+</section>
+
+<footer>
+    <p>&copy; 2025 Fontech Lights. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
